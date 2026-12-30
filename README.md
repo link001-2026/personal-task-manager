@@ -73,7 +73,7 @@ npx vercel dev            # 打开 http://localhost:3000
 | PATCH | `/api/goals` | 更新目标，请求体 `{ id, patch }` |
 | DELETE | `/api/goals` | 删除目标，请求体 `{ id }` |
 
-任务字段（前端 camelCase ↔ 数据库 snake_case 由服务端转换）：`id, title, subject, tags, priority, due, est, actual, status, doneAt, goalId, note, repeat, createdAt`；目标字段：`id, name, type, subject, target, end`。
+任务字段（前端 camelCase ↔ 数据库 snake_case 由服务端转换）：`id, title, subject, tags, priority, due, est, actual, status, doneAt, goalId, note, repeat, createdAt`；目标字段：`id, name, type, subject, target, end`（数据库列名为 `end_date`）。
 
 ## 安全说明
 

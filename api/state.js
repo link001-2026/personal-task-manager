@@ -28,7 +28,7 @@ function taskToJs(r) {
 function goalToJs(r) {
   return {
     id: r.id, name: r.name, type: r.type, subject: r.subject,
-    target: r.target || 0, end: r.end || ''
+    target: r.target || 0, end: r.end_date || ''
   };
 }
 

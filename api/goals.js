@@ -23,11 +23,11 @@ function readBody(req) {
 }
 
 function toRow(g) {
-  return { id: g.id, name: g.name, type: g.type, subject: g.subject, target: g.target || 0, end: g.end || '' };
+  return { id: g.id, name: g.name, type: g.type, subject: g.subject, target: g.target || 0, end_date: g.end || '' };
 }
 
 function toJs(r) {
-  return { id: r.id, name: r.name, type: r.type, subject: r.subject, target: r.target || 0, end: r.end || '' };
+  return { id: r.id, name: r.name, type: r.type, subject: r.subject, target: r.target || 0, end: r.end_date || '' };
 }
 
 module.exports = async (req, res) => {

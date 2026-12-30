@@ -39,7 +39,7 @@ create table if not exists public.goals (
   type     text not null default '其他',      -- 刷题 / 背诵 / 项目 / 其他
   subject  text not null default '其他',
   target   integer not null default 10,       -- 目标量
-  end      text                               -- 截止日期
+  end_date text                               -- 截止日期
 );
 
 comment on table public.goals is '学习目标表：一个阶段要完成的总量';
