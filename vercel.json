@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/state.js": { "maxDuration": 10 },
+    "api/tasks.js": { "maxDuration": 10 },
+    "api/goals.js": { "maxDuration": 10 }
+  }
+}

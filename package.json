@@ -1,0 +1,16 @@
+{
+  "name": "personal-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "个人任务管理系统 · Vercel 静态前端 + Serverless API + Supabase",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.0",
+    "dotenv": "^16.6.1"
+  }
+}
